@@ -1,6 +1,6 @@
 package b_java_basics.methods_and_call_stack.week1day5;
 
-public class conditionalStatements {
+public class conditionalIterativeStatements {
 
     public static void ifStatements() {
         //Integer var1 = (Integer) 15;
